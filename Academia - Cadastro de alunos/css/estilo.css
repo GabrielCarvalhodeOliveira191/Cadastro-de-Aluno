@@ -143,11 +143,6 @@ header a:hover{
 .botao-finalizar:hover{
     background-color: var(--cor-secundaria);
 }
-
-/* ---------- RODAPÉ ---------- */
-
-/* ---------- RESPONSIVO ---------- */
-
 @media (max-width: 600px){
 
     .cabecalho{
